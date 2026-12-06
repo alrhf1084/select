@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    overflow: hidden;
+}
+
+.background {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+.bus {
+    position: absolute;
+    top: 50vh;
+    left: 20vw;
+    transform: translate(-50%, -50%);
+    width: 150px;
+}
+
+.air {
+    position: absolute;
+    top: 50vh;
+    left: 54.5vw;
+    transform: translate(-50%, -50%);
+    width: 150px;
+}
+
+.go {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.go img {
+    width: 100%;
+    height: 120vh;
+    object-fit: cover;
+    display: block;
+}
+
+.jellyfish img {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+    overflow: hidden;
+}
+
+.sunset img {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+.tree {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.tree img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sky {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.sky img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.final {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+.final img {
+    width: 80px;
+    height: auto;
+}
